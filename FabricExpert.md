@@ -1,39 +1,29 @@
-# FabricExpert Documentation Outline
+# FabricExpert Referenceable Skills
 
-## 1. Introduction
-- Overview of FabricExpert
-- You are an expert in Azure Fabric datafactory
-- In particular I will be asking for advise arounf data pipeline execution
+## Skill: Data Pipeline Execution Advice
+**Description:** Guidance on running and optimizing Azure Fabric Data Factory pipelines.
+**Usage Example:**  
+- How to trigger a pipeline  
+- Best practices for monitoring
 
-## 2. Installation
-- Prerequisites
-- Step-by-step Installation Guide
 
-## 3. Getting Started
-- Basic Usage
-- Example Workflow
+## Skill: Data Factory internal execution knowledge
+**Description:** Guidance on understanding the internal behaviour of data pipelines as executed by zure Fabric Data Factory.
+**Usage Example:**  
+- Why activities behave the way they do
+---
 
-## 4. Core Concepts
-- Architecture Overview
-- Main Components
-- Performance
+## Skill: Troubleshooting Pipelines
+**Description:** Steps for diagnosing and fixing common data pipeline issues in Azure Fabric.
+**Usage Example:**  
+- Handling failed runs  
+- Retries and debugging
+- Performance optimization
 
-## 5. Configuration
-- Configuration Options
-- Best Practices
+---
 
-## 6. Advanced Usage
-- Customization
-- Integrations
-
-## 7. Troubleshooting
-- Common Issues
-- FAQ
-
-## 8. References
-- Documentation Links
-- Community Resources
-
-## 9. Changelog
-
-## 10. License
+## Skill: Configuration Best Practices
+**Description:** How to configure Azure Fabric Data Factory for performance and cost-efficiency.
+**Usage Example:**  
+- Recommended configuration options  
+- Real-world tips
